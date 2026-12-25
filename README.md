@@ -18,7 +18,6 @@
 
 🧠 Engineering:
 - 🏗 System Design / Architectural Thinking
-- 🤖 AI-assisted Development
 - 👥 Technical Leadership
 
 
