@@ -1,9 +1,10 @@
-👋 Hi, i'm Roman <br>
-👀 I’m interested in Python
+👋 Hi, I'm Roman
+
+👀 I'm interested in Python Backend Development.
 
 🛠 I can:
-- 🔧 Django 
-- 🗄 MySql
+- 🔧 Django
+- 🗄 MySQL
 - 🌱 Git / GitHub / GitLab
 
 🔧 I know:
@@ -12,9 +13,13 @@
 - 🔧 CSS
 - 🔧 JavaScript
 
-How to reach me
-- 📫 vashhukr2008@gmail.com
-- 📫 telegram: @KaradevFaceKid
-- 📫 Discord: archangel_princess
-- 📫 vk.com/GospodinKaradev
+🧠 Engineering:
+- 🏗 System Design / Architectural Thinking
+- 🤖 AI-assisted Development
+- 👥 Technical Leadership
 
+📫 How to reach me:
+- vashhukr2008@gmail.com
+- Telegram: @KaradevFaceKid
+- Discord: archangel_princess
+- VK: vk.com/GospodinKaradev
